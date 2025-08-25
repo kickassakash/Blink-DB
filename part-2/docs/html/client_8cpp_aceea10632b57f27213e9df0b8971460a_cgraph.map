@@ -1,0 +1,7 @@
+<map id="send_command" name="send_command">
+<area shape="rect" id="Node000001" title="Send a command to the server." alt="" coords="5,31,119,56"/>
+<area shape="rect" id="Node000002" href="$namespaceresp.html#afc08a25a3f8212d454752bfbc5fc192b" title=" " alt="" coords="181,5,362,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,34,165,28,166,34,120,39"/>
+<area shape="rect" id="Node000003" href="$namespaceresp.html#ab31555442c39cedaa27f05b7bd6ff6ca" title=" " alt="" coords="167,55,376,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,47,151,51,151,56,119,53"/>
+</map>

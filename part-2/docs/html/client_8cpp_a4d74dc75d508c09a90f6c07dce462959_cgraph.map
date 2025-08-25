@@ -1,0 +1,6 @@
+<map id="receive_response" name="receive_response">
+<area shape="rect" id="Node000001" title="Receive and parse a response from the server." alt="" coords="5,29,129,55"/>
+<area shape="rect" id="Node000002" href="$namespaceresp.html#addd484f4885967de83a9f81431ea06b2" title=" " alt="" coords="177,29,316,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,40,161,40,161,45,129,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="216,30,210,21,214,11,226,5,246,3,268,5,280,12,277,16,266,10,246,8,228,10,218,15,215,20,221,28"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title="Main function." alt="" coords="5,80,55,106"/>
+<area shape="rect" id="Node000002" href="$client_8cpp.html#aa2c689d56cae93b991c9ef7aad02a74c" title="Connect to a BLINK DB server." alt="" coords="103,5,231,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="46,77,101,40,111,35,113,40,104,44,49,82"/>
+<area shape="rect" id="Node000003" href="$client_8cpp.html#a4d74dc75d508c09a90f6c07dce462959" title="Receive and parse a response from the server." alt="" coords="105,55,228,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="55,86,90,79,91,84,56,91"/>
+<area shape="rect" id="Node000005" href="$client_8cpp.html#aceea10632b57f27213e9df0b8971460a" title="Send a command to the server." alt="" coords="110,104,224,130"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="56,94,96,102,95,107,55,100"/>
+<area shape="rect" id="Node000008" href="$client_8cpp.html#a22d8a86d9030d2cfef90844536909574" title="Split a string into words." alt="" coords="144,153,190,179"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="50,104,104,140,131,152,129,157,101,145,47,108"/>
+<area shape="rect" id="Node000004" href="$namespaceresp.html#addd484f4885967de83a9f81431ea06b2" title=" " alt="" coords="314,55,453,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="229,65,298,65,298,70,229,70"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="348,56,340,46,345,36,359,30,384,28,410,31,424,38,421,42,409,36,384,33,361,35,348,40,346,45,352,53"/>
+<area shape="rect" id="Node000006" href="$namespaceresp.html#afc08a25a3f8212d454752bfbc5fc192b" title=" " alt="" coords="294,104,474,130"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="224,114,278,114,278,120,224,120"/>
+<area shape="rect" id="Node000007" href="$namespaceresp.html#ab31555442c39cedaa27f05b7bd6ff6ca" title=" " alt="" coords="279,153,488,179"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="224,127,310,147,309,152,223,132"/>
+</map>
